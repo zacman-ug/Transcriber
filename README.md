@@ -19,6 +19,16 @@ Install the Python dependencies:
 python -m pip install -r requirements.txt
 ```
 
+## Deploy to Render
+
+The `render.yaml` Blueprint runs this Streamlit app as a native Python web
+service and installs FFmpeg. Push the project to GitHub, then create a
+Blueprint on Render and select the repository. Render uses `requirements.txt`
+for Python packages and automatically redeploys when you push later commits.
+No Dockerfile is needed. Choose an instance with enough memory for the speech
+model; at least 2 GB RAM is recommended because lower-memory instances may
+run out of memory while loading it.
+
 ## Usage
 
 ### Browser interface
