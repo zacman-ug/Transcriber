@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Transcribe video audio into text and subtitle files."
+    >
+    <title>Video Transcriber</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #17212b;
+        background: #f3f6f8;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+      }
+
+      main {
+        width: min(42rem, calc(100% - 3rem));
+        padding: 3rem;
+        border: 1px solid #dce4e9;
+        border-radius: 1.25rem;
+        background: #fff;
+        box-shadow: 0 1.5rem 4rem #17212b12;
+      }
+
+      .eyebrow {
+        color: #087e70;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0.75rem 0;
+        font-size: clamp(2rem, 7vw, 3.5rem);
+        line-height: 1.05;
+      }
+
+      p {
+        color: #4c5c68;
+        line-height: 1.65;
+      }
+
+      .notice {
+        margin: 2rem 0;
+        padding: 1rem 1.25rem;
+        border-left: 4px solid #e6a23c;
+        border-radius: 0.35rem;
+        background: #fff8eb;
+      }
+
+      .notice p {
+        margin: 0;
+      }
+
+      a {
+        display: inline-block;
+        padding: 0.8rem 1.1rem;
+        border-radius: 0.6rem;
+        background: #087e70;
+        color: #fff;
+        font-weight: 650;
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        background: #06685d;
+      }
+
+      @media (max-width: 35rem) {
+        main {
+          padding: 2rem 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Luganda and English</p>
+      <h1>Video Transcriber</h1>
+      <p>
+        Create text transcripts and SRT subtitles from your video audio.
+      </p>
+      <section class="notice" aria-label="Deployment information">
+        <p>
+          This Netlify page is static and cannot run the Python transcription
+          engine. Deploy the app on Streamlit Community Cloud, then link that
+          app here to enable transcription.
+        </p>
+      </section>
+      <a href="https://share.streamlit.io/">Set up the transcription app</a>
+    </main>
+  </body>
+</html>
